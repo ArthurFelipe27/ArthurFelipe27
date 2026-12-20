@@ -1,57 +1,98 @@
 <div align="center">
 
-  <a href="https://arthurfelipe.dev.br">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=21&pause=1100&color=F97316&background=0E101A&center=true&vCenter=true&width=780&lines=%3E_+ARTHUR+FELIPE+%7C+SOFTWARE+DEVELOPER;ADS+%7C+FULL-STACK%2C+DESKTOP+%26+REST+APIs;PYTHON%2C+JAVA%2C+JS%2FTS+%26+DOCKER" alt="Arthur Felipe | Software Developer" />
-  </a>
+<a href="https://arthurfelipe.dev.br">
+  <img width="100%" src="./assets/banner.png" alt="Banner Arthur Felipe" />
+</a>
 
-  <br /><br />
+<br /><br />
 
-  <strong>Software Developer | Full-Stack & Desktop Applications</strong>
-
-  <br />
-
-  <code>ADS</code> • <code>PYTHON</code> • <code>JAVA</code> • <code>JAVASCRIPT</code> • <code>TYPESCRIPT</code> • <code>SQL</code> • <code>DOCKER</code>
-
-  <br /><br />
-
-  <a href="https://arthurfelipe.dev.br">
-    <img src="https://img.shields.io/badge/Portf%C3%B3lio-arthurfelipe.dev.br-F97316?style=for-the-badge&logo=googlechrome&logoColor=0E101A" alt="Portfólio" />
-  </a>
-  <a href="https://www.linkedin.com/in/arthurfelipedasilvamatos/">
-    <img src="https://img.shields.io/badge/LinkedIn-Conectar-0E101A?style=for-the-badge&logo=linkedin&logoColor=F97316" alt="LinkedIn" />
-  </a>
-  <a href="mailto:arthurfelipedasilvamatosdev@gmail.com">
-    <img src="https://img.shields.io/badge/E--mail-Contato-0E101A?style=for-the-badge&logo=gmail&logoColor=F97316" alt="E-mail" />
-  </a>
+<img src="https://img.shields.io/github/followers/ArthurFelipe27?label=FOLLOWERS&style=for-the-badge&color=f97316&labelColor=0E101A" alt="Followers" />
+<img src="https://img.shields.io/github/stars/ArthurFelipe27?label=STARS&style=for-the-badge&color=ff7a1a&labelColor=0E101A" alt="Stars" />
+<img src="https://komarev.com/ghpvc/?username=ArthurFelipe27&label=VIEWS&color=f97316&style=for-the-badge" alt="Profile Views" />
 
 </div>
 
----
+<br />
 
-### `>_ perfil.cfg`
+<table>
+  <tr>
+    <td align="center" valign="middle" width="32%">
+      <img src="./assets/scooby.gif" width="210" alt="Scooby-Doo" />
+      <br />
+      <sub><i>"Zoinks! Mais um bug desmascarado!"</i></sub>
+    </td>
+    <td valign="top" width="68%">
+      <h3>🕵️‍♂️ Who Am I?</h3>
+      <p>
+        Olá! Sou <strong>Arthur Felipe</strong>, formado em <strong>Tecnologia em Análise e Desenvolvimento de Sistemas</strong> pela <strong>Universidade Projeção (Brasília/DF)</strong>.
+      </p>
+      <p>
+        Atuo com desenvolvimento de software focado em <strong>Web Full-Stack</strong>, <strong>aplicações Desktop</strong> e <strong>APIs REST</strong>, utilizando <strong>Python, Java, JavaScript/TypeScript, SQL, Docker, Nginx e Cloudflare Tunnel</strong>.
+      </p>
+      <p>
+        Em busca da minha primeira oportunidade como <strong>Júnior / Trainee</strong>, resolvendo cada desafio de código como se fosse um caso da <em>Mistério S/A</em>.
+      </p>
+    </td>
+  </tr>
+</table>
 
-```ini
-[IDENTIDADE]
-NOME           = Arthur Felipe
-FORMAÇÃO       = Tecnologia em Análise e Desenvolvimento de Sistemas
-INSTITUIÇÃO    = Universidade Projeção - Brasília/DF
+<div align="center">
 
-[ATUAÇÃO]
-ESPECIALIDADE  = Desenvolvimento de Software
-FOCO           = Web Full-Stack, Desktop e APIs REST
-INFRAESTRUTURA = Docker, Nginx e Cloudflare Tunnel
+**You can click here**
 
-[OBJETIVO]
-OPORTUNIDADES  = Júnior / Trainee
-INTERESSE      = Projetos reais e desenvolvimento de soluções
-PORTFÓLIO      = https://arthurfelipe.dev.br
-```
+<a href="https://arthurfelipe.dev.br">
+  <img src="https://img.shields.io/badge/PORTF%C3%93LIO-f97316?style=for-the-badge&logo=googlechrome&logoColor=0E101A" alt="Portfólio" />
+</a>
+<a href="https://www.linkedin.com/in/arthurfelipedasilvamatos/">
+  <img src="https://img.shields.io/badge/LINKEDIN-ff7a1a?style=for-the-badge&logo=linkedin&logoColor=0E101A" alt="LinkedIn" />
+</a>
+<a href="mailto:arthurfelipedasilvamatosdev@gmail.com">
+  <img src="https://img.shields.io/badge/GMAIL-0E101A?style=for-the-badge&logo=gmail&logoColor=f97316" alt="E-mail" />
+</a>
 
----
+</div>
+
+> [!CAUTION]
+> *Code is never finished, it only gets better.*
+> *E se não fossem esses bugs intrometidos, esse deploy teria funcionado de primeira!*
+
+<div align="center">
+
+### 📊 GitHub Stats & Contributions
+
+<img src="https://github-readme-stats.vercel.app/api?username=ArthurFelipe27&show_icons=true&theme=dark&bg_color=0E101A&title_color=f97316&icon_color=ff7a1a&text_color=ffffff&border_color=f97316" height="165" alt="GitHub Stats" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ArthurFelipe27&layout=compact&theme=dark&bg_color=0E101A&title_color=f97316&text_color=ffffff&border_color=f97316" height="165" alt="Top Languages" />
+
+</div>
+
+<table>
+  <tr>
+    <td align="center" valign="top" width="50%">
+      <h3>🛠️ My Tech Stack</h3>
+      <p>
+        <img src="https://skillicons.dev/icons?i=python,java,js,ts,html,css,bash,spring,flask,react,vite,tailwind&perline=6" alt="Linguagens e Frameworks" />
+        <br />
+        <img src="https://skillicons.dev/icons?i=mysql,sqlite,firebase,docker,nginx,cloudflare,git,github&perline=6" alt="Banco e Infraestrutura" />
+      </p>
+      <sub>
+        <code>Waitress</code> • <code>REST APIs</code> • <code>PyWebView</code> • <code>ReportLab</code> • <code>fpdf2</code> • <code>Pandas</code> • <code>OpenPyXL</code> • <code>SQLAlchemy</code> • <code>Docker Compose</code>
+      </sub>
+      <br /><br />
+      <img src="https://img.shields.io/badge/Google_Gemini-0E101A?style=for-the-badge&logo=googlegemini&logoColor=F97316" alt="Google Gemini" />
+      <img src="https://img.shields.io/badge/Antigravity-0E101A?style=for-the-badge&logo=google&logoColor=F97316" alt="Antigravity" />
+    </td>
+    <td align="center" valign="top" width="50%">
+      <h3>⭐ Featured & Stats</h3>
+      <a href="https://github.com/ArthurFelipe27/OrcaPRO-Desktop">
+        <img src="https://github-readme-stats.vercel.app/api/pin/?username=ArthurFelipe27&repo=OrcaPRO-Desktop&bg_color=f97316&title_color=0E101A&text_color=0E101A&icon_color=0E101A&hide_border=true" alt="OrcaPRO-Desktop" />
+      </a>
+      <br /><br />
+      <img src="https://github-readme-streak-stats.herokuapp.com/?user=ArthurFelipe27&theme=dark&background=0E101A&border=f97316&ring=ff7a1a&fire=f97316&currStreakLabel=ff7a1a&sideLabels=ffffff&currStreakNum=f97316&sideNums=ff7a1a&dates=cccccc" alt="GitHub Streak" />
+    </td>
+  </tr>
+</table>
 
 ### `>_ projetos_em_destaque`
-
-Projetos desenvolvidos com foco em aplicações funcionais, automação de processos, organização de dados e soluções de software.
 
 <table>
   <tr>
@@ -84,8 +125,6 @@ Projetos desenvolvidos com foco em aplicações funcionais, automação de proce
   </tr>
 </table>
 
----
-
 ### `>_ projetos_em_evolucao`
 
 | Projeto | Status | Descrição |
@@ -94,68 +133,12 @@ Projetos desenvolvidos com foco em aplicações funcionais, automação de proce
 | **BioScan** | `PAUSADO` | Identificador botânico com React, TypeScript, Python e IA; pausado por infraestrutura ([ver vídeo demo](https://www.linkedin.com/feed/update/urn:li:activity:7448112514166562817/)). |
 | **Asteroide 2D** | `EM DESENVOLVIMENTO` | Jogo arcade espacial 2D com estética retrô desenvolvido em Python com Pygame. |
 
----
-
-### `>_ stack_tecnologica`
-
-**Linguagens**
-<br />
-<img src="https://img.shields.io/badge/Python-0E101A?style=for-the-badge&logo=python&logoColor=F97316" alt="Python" />
-<img src="https://img.shields.io/badge/Java-0E101A?style=for-the-badge&logo=openjdk&logoColor=F97316" alt="Java" />
-<img src="https://img.shields.io/badge/JavaScript_ES6+-0E101A?style=for-the-badge&logo=javascript&logoColor=F97316" alt="JavaScript" />
-<img src="https://img.shields.io/badge/TypeScript-0E101A?style=for-the-badge&logo=typescript&logoColor=F97316" alt="TypeScript" />
-<img src="https://img.shields.io/badge/HTML5-0E101A?style=for-the-badge&logo=html5&logoColor=F97316" alt="HTML5" />
-<img src="https://img.shields.io/badge/CSS3-0E101A?style=for-the-badge&logo=css3&logoColor=F97316" alt="CSS3" />
-<img src="https://img.shields.io/badge/Bash-0E101A?style=for-the-badge&logo=gnubash&logoColor=F97316" alt="Bash" />
-
-**Backend & Frameworks**
-<br />
-<img src="https://img.shields.io/badge/Spring_Boot-0E101A?style=for-the-badge&logo=springboot&logoColor=F97316" alt="Spring Boot" />
-<img src="https://img.shields.io/badge/Flask-0E101A?style=for-the-badge&logo=flask&logoColor=F97316" alt="Flask" />
-<img src="https://img.shields.io/badge/Waitress-0E101A?style=for-the-badge&logo=python&logoColor=F97316" alt="Waitress" />
-<img src="https://img.shields.io/badge/React-0E101A?style=for-the-badge&logo=react&logoColor=F97316" alt="React" />
-<img src="https://img.shields.io/badge/Vite-0E101A?style=for-the-badge&logo=vite&logoColor=F97316" alt="Vite" />
-<img src="https://img.shields.io/badge/Tailwind_CSS-0E101A?style=for-the-badge&logo=tailwindcss&logoColor=F97316" alt="Tailwind CSS" />
-<img src="https://img.shields.io/badge/REST_APIs-0E101A?style=for-the-badge&logo=fastapi&logoColor=F97316" alt="REST APIs" />
-
-**Desktop & Processamento**
-<br />
-<img src="https://img.shields.io/badge/PyWebView-0E101A?style=for-the-badge&logo=python&logoColor=F97316" alt="PyWebView" />
-<img src="https://img.shields.io/badge/ReportLab-0E101A?style=for-the-badge&logo=adobeacrobatreader&logoColor=F97316" alt="ReportLab" />
-<img src="https://img.shields.io/badge/fpdf2-0E101A?style=for-the-badge&logo=adobeacrobatreader&logoColor=F97316" alt="fpdf2" />
-<img src="https://img.shields.io/badge/Pandas-0E101A?style=for-the-badge&logo=pandas&logoColor=F97316" alt="Pandas" />
-<img src="https://img.shields.io/badge/OpenPyXL-0E101A?style=for-the-badge&logo=microsoftexcel&logoColor=F97316" alt="OpenPyXL" />
-
-**Banco de Dados**
-<br />
-<img src="https://img.shields.io/badge/MySQL-0E101A?style=for-the-badge&logo=mysql&logoColor=F97316" alt="MySQL" />
-<img src="https://img.shields.io/badge/SQLite-0E101A?style=for-the-badge&logo=sqlite&logoColor=F97316" alt="SQLite" />
-<img src="https://img.shields.io/badge/SQLAlchemy-0E101A?style=for-the-badge&logo=sqlalchemy&logoColor=F97316" alt="SQLAlchemy" />
-<img src="https://img.shields.io/badge/Firebase-0E101A?style=for-the-badge&logo=firebase&logoColor=F97316" alt="Firebase" />
-
-**Infraestrutura & Ferramentas**
-<br />
-<img src="https://img.shields.io/badge/Docker-0E101A?style=for-the-badge&logo=docker&logoColor=F97316" alt="Docker" />
-<img src="https://img.shields.io/badge/Docker_Compose-0E101A?style=for-the-badge&logo=docker&logoColor=F97316" alt="Docker Compose" />
-<img src="https://img.shields.io/badge/Nginx-0E101A?style=for-the-badge&logo=nginx&logoColor=F97316" alt="Nginx" />
-<img src="https://img.shields.io/badge/Cloudflare_Tunnel-0E101A?style=for-the-badge&logo=cloudflare&logoColor=F97316" alt="Cloudflare Tunnel" />
-<img src="https://img.shields.io/badge/Git-0E101A?style=for-the-badge&logo=git&logoColor=F97316" alt="Git" />
-<img src="https://img.shields.io/badge/GitHub-0E101A?style=for-the-badge&logo=github&logoColor=F97316" alt="GitHub" />
-
----
-
 <div align="center">
 
-  ### `>_ system.status`
+<br />
 
-  <strong>Transformando ideias em soluções de software.</strong>
+<a href="https://arthurfelipe.dev.br">🌐 arthurfelipe.dev.br</a>
 
-  <br />
-
-  <a href="https://arthurfelipe.dev.br">🌐 arthurfelipe.dev.br</a>
-
-  <br /><br />
-
-  <sub>Desenvolvido com dedicação, lógica e algumas linhas de código.</sub>
+<sub>Transformando ideias em soluções de software • Desenvolvido com dedicação, lógica e alguns Biscoitos Scooby.</sub>
 
 </div>
